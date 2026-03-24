@@ -1,0 +1,1 @@
+Write a program to enter student name, three subjects and results, calculate average and grade
